@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content:center ;
+    flex-direction: column;
+    height: 100vh;
+    background: #292728;
+    
+}
+.container{
+    background-color: #CBC3BC;
+    max-height: 100vh;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 40px;
+}
+.input-container{
+    display:flex;
+    align-items:center;
+    background-color: azure;
+    margin: 20px ;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #76e2d6;
+    
+}
+#password-display{
+    background-color: transparent;
+    display:flex;
+    align-items:center;
+    border: none;
+    height: 2rem;
+} 
+.copy-button{
+    font-size:20px;
+    margin-left:10px;
+    cursor:pointer;
+    color:rgb(0, 0, 0);
+}
+
+#generate-btn{
+    padding: 10px 20px;
+    border: none;
+    background-color: #3a9ab4;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+#generate-btn:hover{
+    background-color: #a30fc1;
+    scale: .98;
+    border: 2px solid green;
+}
+.alert-container{
+    display: none;
+    margin-top: 7%;
+    background-color: azure;
+    width: 40vh;
+    height: 3vh;
+    text-align: center;
+    padding-top: 2px;
+    border-radius: 8px;
+    
+}
